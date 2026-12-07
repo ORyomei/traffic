@@ -287,6 +287,10 @@
   "2026-12-05": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "downloads": {
@@ -653,6 +657,13 @@
    "v1.0/ADS8688A_Module-v1.0.step": 1,
    "v1.0/ads8688a-module-v1.0-bom-pnp.zip": 2,
    "v1.0/ads8688a-module-v1.0-gerber.zip": 1
+  },
+  "2026-12-07": {
+   "v1.0/ADS8688A_MODULE-v1.0.IntLib": 0,
+   "v1.0/ADS8688A_Module-v1.0.pdf": 2,
+   "v1.0/ADS8688A_Module-v1.0.step": 1,
+   "v1.0/ads8688a-module-v1.0-bom-pnp.zip": 3,
+   "v1.0/ads8688a-module-v1.0-gerber.zip": 2
   }
  },
  "paths": {
@@ -1678,6 +1689,14 @@
     "title": "Overview",
     "uniques": 2
    }
+  ],
+  "2026-12-07": [
+   {
+    "count": 3,
+    "path": "/ORyomei/ads8688a-module",
+    "title": "Overview",
+    "uniques": 3
+   }
   ]
  },
  "referrers": {
@@ -2029,6 +2048,13 @@
     "referrer": "github.com",
     "uniques": 2
    }
+  ],
+  "2026-12-07": [
+   {
+    "count": 3,
+    "referrer": "github.com",
+    "uniques": 3
+   }
   ]
  },
  "repo": "ORyomei/ads8688a-module",
@@ -2320,6 +2346,10 @@
   "2026-12-05": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }

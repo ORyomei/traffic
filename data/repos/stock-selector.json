@@ -291,6 +291,10 @@
   "2026-12-06": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "paths": {
@@ -805,6 +809,14 @@
     "title": "/issues/14",
     "uniques": 1
    }
+  ],
+  "2026-12-08": [
+   {
+    "count": 1,
+    "path": "/ORyomei/stock-selector/issues/14",
+    "title": "/issues/14",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -962,7 +974,8 @@
   "2026-12-04": [],
   "2026-12-05": [],
   "2026-12-06": [],
-  "2026-12-07": []
+  "2026-12-07": [],
+  "2026-12-08": []
  },
  "repo": "ORyomei/stock-selector",
  "views": {
@@ -1255,6 +1268,10 @@
    "uniques": 1
   },
   "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
    "count": 0,
    "uniques": 0
   }

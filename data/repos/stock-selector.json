@@ -829,6 +829,14 @@
     "title": "/issues/14",
     "uniques": 1
    }
+  ],
+  "2026-12-10": [
+   {
+    "count": 1,
+    "path": "/ORyomei/stock-selector/issues/14",
+    "title": "/issues/14",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -988,7 +996,8 @@
   "2026-12-06": [],
   "2026-12-07": [],
   "2026-12-08": [],
-  "2026-12-09": []
+  "2026-12-09": [],
+  "2026-12-10": []
  },
  "repo": "ORyomei/stock-selector",
  "views": {

@@ -279,6 +279,10 @@
   "2026-12-18": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "paths": {
@@ -2508,6 +2512,14 @@
     "title": "/issues/1",
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "count": 1,
+    "path": "/ORyomei/Teensy4TinyUSB/issues/1",
+    "title": "/issues/1",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -2898,7 +2910,8 @@
   "2026-12-17": [],
   "2026-12-18": [],
   "2026-12-19": [],
-  "2026-12-20": []
+  "2026-12-20": [],
+  "2026-12-21": []
  },
  "repo": "ORyomei/Teensy4TinyUSB",
  "views": {
@@ -3179,6 +3192,10 @@
    "uniques": 0
   },
   "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
    "count": 0,
    "uniques": 0
   }

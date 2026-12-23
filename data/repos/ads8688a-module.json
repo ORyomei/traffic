@@ -838,6 +838,16 @@
    "v1.1/ADS8688A_Module-v1.1-kicad-library.zip": 1,
    "v1.1/ads8688a-module-v1.1-bom-pnp.zip": 1,
    "v1.1/ads8688a-module-v1.1-gerber.zip": 1
+  },
+  "2026-12-23": {
+   "v1.0/ADS8688A_MODULE-v1.0.IntLib": 1,
+   "v1.0/ADS8688A_Module-v1.0.pdf": 3,
+   "v1.0/ADS8688A_Module-v1.0.step": 2,
+   "v1.0/ads8688a-module-v1.0-bom-pnp.zip": 4,
+   "v1.0/ads8688a-module-v1.0-gerber.zip": 3,
+   "v1.1/ADS8688A_Module-v1.1-kicad-library.zip": 1,
+   "v1.1/ads8688a-module-v1.1-bom-pnp.zip": 1,
+   "v1.1/ads8688a-module-v1.1-gerber.zip": 1
   }
  },
  "paths": {
@@ -2099,6 +2109,68 @@
     "title": "/graphs/contributors",
     "uniques": 1
    }
+  ],
+  "2026-12-23": [
+   {
+    "count": 13,
+    "path": "/ORyomei/ads8688a-module",
+    "title": "Overview",
+    "uniques": 3
+   },
+   {
+    "count": 3,
+    "path": "/ORyomei/ads8688a-module/releases/tag/v1.0",
+    "title": "/releases/tag/v1.0",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/ORyomei/ads8688a-module/blob/main/images/schematic.png",
+    "title": "/blob/main/images/schematic.png",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/ORyomei/ads8688a-module/commits/main",
+    "title": "/commits/main",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/ORyomei/ads8688a-module/issues",
+    "title": "/issues",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/ORyomei/ads8688a-module/releases/tag/v1.1",
+    "title": "/releases/tag/v1.1",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/ORyomei/ads8688a-module/tree/v1.0",
+    "title": "/tree/v1.0",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/ORyomei/ads8688a-module/blob/main/docs/design.md",
+    "title": "/blob/main/docs/design.md",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/ORyomei/ads8688a-module/compare/v1.1...v1.0",
+    "title": "/compare/v1.1...v1.0",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/ORyomei/ads8688a-module/graphs/contributors",
+    "title": "/graphs/contributors",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -2557,6 +2629,13 @@
    }
   ],
   "2026-12-22": [
+   {
+    "count": 1,
+    "referrer": "search.brave.com",
+    "uniques": 1
+   }
+  ],
+  "2026-12-23": [
    {
     "count": 1,
     "referrer": "search.brave.com",

@@ -2548,6 +2548,14 @@
     "title": "/issues/1",
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "count": 1,
+    "path": "/ORyomei/Teensy4TinyUSB/issues/1",
+    "title": "/issues/1",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -2941,7 +2949,8 @@
   "2026-12-20": [],
   "2026-12-21": [],
   "2026-12-22": [],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": []
  },
  "repo": "ORyomei/Teensy4TinyUSB",
  "views": {

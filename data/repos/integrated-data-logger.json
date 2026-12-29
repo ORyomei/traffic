@@ -375,6 +375,10 @@
   "2026-12-27": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-28": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "paths": {
@@ -465,6 +469,14 @@
     "title": "Overview",
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "count": 1,
+    "path": "/ORyomei/integrated-data-logger",
+    "title": "Overview",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -541,7 +553,8 @@
   "2026-12-25": [],
   "2026-12-26": [],
   "2026-12-27": [],
-  "2026-12-28": []
+  "2026-12-28": [],
+  "2026-12-29": []
  },
  "repo": "ORyomei/integrated-data-logger",
  "views": {
@@ -918,6 +931,10 @@
    "uniques": 1
   },
   "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
    "count": 0,
    "uniques": 0
   }
